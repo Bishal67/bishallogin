@@ -11,4 +11,5 @@ Open http://localhost:8080 -> Register -> Login.
 JDK 17+, Maven 3.6+
 
 1st commit
-2nd commit
+2nd commit 
+3rd commit
