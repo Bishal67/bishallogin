@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><title>Login - Bishal</title>
+<style>
+ body{font-family:system-ui,Arial,sans-serif;background:#f3f4f6;display:flex;justify-content:center;align-items:center;min-height:100vh;margin:0}
+ .card{background:#fff;padding:2rem;border-radius:10px;box-shadow:0 4px 16px rgba(0,0,0,.1);width:340px}
+ h2{margin-top:0} label{display:block;margin:.8rem 0 .2rem;font-size:.9rem}
+ input{width:100%;padding:.6rem;border:1px solid #ccc;border-radius:6px;box-sizing:border-box}
+ button{margin-top:1.2rem;width:100%;padding:.7rem;background:#2563eb;color:#fff;border:0;border-radius:6px;cursor:pointer;font-size:1rem}
+ .msg{padding:.5rem;border-radius:6px;margin-bottom:.5rem;font-size:.9rem}
+ .err{background:#fee2e2;color:#991b1b} .ok{background:#dcfce7;color:#166534}
+ a{color:#2563eb} .fe{color:#b91c1c;font-size:.8rem}
+</style>
+</head>
+<body>
+<div class="card">
+  <h2>Login</h2>
+  <div class="msg err" th:if="${param.error}">Invalid username or password.</div>
+  <div class="msg ok" th:if="${param.logout}">You have been logged out.</div>
+  <div class="msg ok" th:if="${param.registered}">Registration successful. Please log in.</div>
+  <form th:action="@{/login}" method="post">
+    <label>Username</label>
+    <input type="text" name="username" required autofocus>
+    <label>Password</label>
+    <input type="password" name="password" required>
+    <button type="submit">Sign in</button>
+  </form>
+  <p>No account? <a th:href="@{/register}">Register</a></p>
+</div>
+</body>
+</html>
