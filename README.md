@@ -9,3 +9,5 @@ Open http://localhost:8080 -> Register -> Login.
 
 ## Requirements
 JDK 17+, Maven 3.6+
+
+1st commit
