@@ -23,7 +23,6 @@ JDK 17+, Maven 3.6+
 4th commit
 5th commit
 6th commit
-7th commit
 =======
 >>>>>>> 53aa321 (Initial commit)
 >>>>>>> cf5324c (;rgb:0000/0000/0000rgb:c0c0/c0c0/c0c0)
